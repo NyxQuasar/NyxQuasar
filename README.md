@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+### ⭐ Listelerim
+
+
+- **[Yıldızladıklarım](https://github.com/NyxQuasar?tab=stars)** – Deneme
+
 <!--
 **NyxQuasar/NyxQuasar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
